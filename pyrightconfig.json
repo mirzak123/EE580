@@ -1,0 +1,5 @@
+{
+  "verboseOutput": true,
+  "venv": ".venv",
+  "venvPath": ".",
+}
